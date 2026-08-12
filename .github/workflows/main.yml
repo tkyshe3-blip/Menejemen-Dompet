@@ -36,6 +36,8 @@ jobs:
         run: |
           rm -rf www
           mkdir -p www
+          ls -lah
+          find . -name "*.zip"
           unzip -o Dompet_V12_Siap_Dibungkus_APK.zip -d extracted
 
           INDEX=$(find extracted -name index.html -type f | head -n 1)
